@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Deekshitha 👋
 
-<!--
-**dee2107/dee2107** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI tools for nonprofit and social impact organizations 
+and make sure they keep running after I leave.
 
-Here are some ideas to get you started:
+## What I work on
+- **Claude-powered automations** for non-technical teams
+- **RAG agents** that ground answers in real documents
+- **LLM evals** to measure what actually matters
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project                                               | What it does |
+
+| [AgriAdvisor](https://github.com/dee2107/agriadvisor) | RAG agent helping smallholder farmers get localized crop advice from 1,200+ extension documents |
+| [CivicPulse](https://github.com/dee2107/civicpulse) | Community feedback summarization tool — piloted with a nonprofit serving 200+ residents |
+
+## Stack
+Python · Claude API · LangChain · RAG · FastAPI · Streamlit · SQL
+
+## Certifications
+Anthropic AI Fluency ✓ · Anthropic Claude 101 ✓ · DeepLearning.AI Prompt Engineering · Google Data Analytics
